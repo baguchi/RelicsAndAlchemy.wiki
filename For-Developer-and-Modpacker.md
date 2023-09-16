@@ -46,3 +46,18 @@ Optional:
 * thick: glow entity and power scale up.(self use power greater)
 * usable: apply the item effect. some item does not work
 * warped: apply the poison. (projectile is add poison cloud too. also with potion, when power is below the 0, add poison or nothing.)
+
+# Item Tags
+
+* ingot_material: This tag is what can make Alchemy Ingot
+* projectile_material: This tag is what can make Alchemy Projectile
+
+# Customize with mod(for modder)
+
+You can customize Alchemy Result on Event and can set Consume Water
+
+> AlchemyEvent.Pre(for ver 0.6.0~)
+You can Cancel and Customize Item
+
+> AlchemyEvent.Post(for ver 0.6.0~)
+You can modifier After the Alchemy
