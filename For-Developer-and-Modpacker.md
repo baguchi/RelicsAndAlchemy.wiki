@@ -33,7 +33,7 @@ Optional:
 * toughness: This make how toughness affected "golem". (Only affected golem)
 * power balance: Temporarily adjust the scale only for that material (it is not affected by mobs)
 
-## Element List
+## BuiltIn Element List
 
 * explosion: make explosion
 * extend: extend scaleable power(projectile use power greater)
