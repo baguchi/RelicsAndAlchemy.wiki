@@ -54,3 +54,8 @@ Alchemy Golem can melee with alchemy buff
 
 * chouros Fruit or Ender pearl: Teleport randomy
 
+## Pro tip
+
+The order in which you place items is important.
+
+It will great affect "power" balance...
