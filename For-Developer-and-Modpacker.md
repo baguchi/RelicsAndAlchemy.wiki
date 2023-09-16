@@ -25,9 +25,24 @@ to make that, add json file to under the ```data/<modid>/relics_and_alchemy/alch
 
 Required:
 * item: Set the what Item affect
-* alchemy_element: Set the Alchemy Element. If you want see the Alchemy Element. go to the alchemy Element page
+* alchemy_element: Set the Alchemy Element. If what element you can set. see the Element List
 
 Optional:
 * power: The overall power of alchemy. also used Alchemy Ingot Attack Increase
 * hardness: this make how harder to mob.
 * toughness: This make how toughness affected "golem". (Only affected golem)
+* power balance: Temporarily adjust the scale only for that material (it is not affected by mobs)
+
+## Element List
+
+* explosion: make explosion
+* extend: extend scaleable power(projectile use power greater)
+* fire: if power is 0 or above. make fire damage. or power is below. make strenth effect
+* freeze: if power is 0 or above. make freeze damage. or power is below. make strenth effect
+* flower: apply the suspicious stew's flower effect. only work with flower
+* soul_echo: if power is 0 or above. make sonic boom like warden. or power is below. heal it
+* sugar: builtIn element not recommend to use
+* teleport: make entity teleport
+* thick: glow entity and power scale up.(self use power greater)
+* usable: apply the item effect. some item does not work
+* warped: apply the poison. (projectile is add poison cloud too. also with potion, when power is below the 0, add poison or nothing.)
