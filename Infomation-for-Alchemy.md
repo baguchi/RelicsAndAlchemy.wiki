@@ -14,7 +14,7 @@ don't forget put campfire under the cauldron and put water!
 
 * Alchemy Potion: This item can drink.(need to put glass bottle on final)
 
-* Alchemy Projectile: This item throw and affect entity(need to put Clay on final)
+* Alchemy Projectile: This item throw and affect entity(need to put Clay Block on final)
 
 * Alchemy Ingot: This item upgrade your tool and weapon even armor(need to put Gold Ingot on final)
 
