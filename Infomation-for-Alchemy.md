@@ -32,13 +32,13 @@ Alchemy Golem can melee with alchemy buff
 
 * soul shard: very dangerous if you drink it when you have given a large amount of power, for projectile use, but you can recover if you make the power value negative
 
-* Sugar: Has the effect of suppressing strength. Not suitable for projectiles
+* Sugar: Has the effect of suppressing strength but increase randomy. Not suitable for projectiles
 
 * Warped Items: Greatly lowers power, but if the power value becomes negative, you will be poisoned.
 
 * Gunpowder: Causes explosion, long range use
 
-* Brown mushroom: Purely lowers power, no power
+* Brown mushroom: Purely lowers power and scale, no power
 
 * Iron: Very unusable for drinks, increases the golem's hardness.
 
