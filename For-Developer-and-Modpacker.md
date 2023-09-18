@@ -15,7 +15,7 @@ to make that, add json file to under the ```data/<modid>/relics_and_alchemy/alch
   "power": 1.25,
   "hardness": 3.5,
   "toughness": 1.2,
-  "power_balance": 0.2,
+  "power_balance": 1.2,
   "alchemy_element": [
   ]
 }
@@ -32,7 +32,7 @@ Optional:
 * hardness: this make how harder to mob.
 * toughness: This make how toughness affected "golem". (Only affected golem)
 * power balance(for 0.6.2.2 or old): Temporarily adjust the scale only for that material (it is not affected by mobs) 
-* power balance(for 0.7.0 or newer): This setting make How much random valve add
+* power balance(for 0.7.0 or newer): This setting make How much random valve scaled
 
 
 ## BuiltIn Element List
